@@ -2,7 +2,7 @@
 
 A critical review, mechanistic synthesis, and scientific critique of **Chai et al., *J. Am. Chem. Soc.* 2024, 146, 263–273** (`doi:10.1021/jacs.3c08616`), **presented in front of a research panel** at the Department of Chemistry, IIT Roorkee.
 
-- [View Full 14-Slide Panel Presentation (PDF)](slides/dual_atom_zn1co1_pdh_review.pdf)
+- [View Full 14-Slide Panel Presentation (PDF)](https://github.com/yerrapragadam-web/literature-review-jacs-dac-pdh/blob/main/review%20of%20jacs.pdf)
 
 > **Why this matters:** Dual-atom catalysts (DACs) bridge single-atom catalysis and homogeneous active sites. This review dissects how a hetero-pair (Zn₁Co₁/NC) breaks the classic activity–selectivity trade-off in endothermic propane dehydrogenation (C₃H₈ ⇌ C₃H₆ + H₂, ΔᵣH° = 124.27 kJ/mol, 500–700 °C) via **reactive bridged-N states** and **H-assisted desorption**—and critically evaluates where the DFT and experimental evidence falls short.
 
